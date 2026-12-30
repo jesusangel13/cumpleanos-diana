@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07131e">
+  <meta name="description" content="Un pequeño regalo de cumpleaños para Diana.">
+  <title>Feliz cumpleaños, Diana | Miku × ROG Edition</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+
+    <audio
+    id="audio-mp3"
+    src="music/Mañanitas con Miku Hatsune.mp3"
+    loop
+    preload="auto">
+</audio>
+  <!-- VIDEO DE FONDO:
+       Coloca tu wallpaper MP4 en video/fondo.mp4.
+       Se reproduce automáticamente, en silencio y en bucle. -->
+
+  <div class="video-background" aria-hidden="true">
+    <video id="backgroundVideo" autoplay muted loop playsinline preload="auto">
+      <source src="videos/Hatsune Miku  Live Wallpaper 4K.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <div class="background-shade" aria-hidden="true"></div>
+
+  <canvas id="ambientCanvas" aria-hidden="true"></canvas>
+  <canvas id="fireworksCanvas" aria-hidden="true"></canvas>
+
+  <!-- CABECERA -->
+
+  <header class="topbar">
+
+    <a class="brand" href="#inicio" aria-label="Ir al inicio">
+      <span class="brand-mark">✦</span>
+      <span>MIKU <b>×</b> ROG</span>
+      <small>HAPPY BIRTHDAY EDITION</small>
+    </a>
+
+    <span class="topbar-note">
+      A LITTLE GIFT FOR DIANA
+    </span>
+
+  </header>
+
+  <main>
+
+    <!-- HERO PRINCIPAL -->
+
+    <section class="hero" id="inicio">
+
+      <div class="hero-copy">
+
+        <p class="eyebrow">
+          <span></span>
+          A SPECIAL DAY • 100% MADE WITH CARE
+        </p>
+
+        <p class="hero-kicker">
+          HATSUNE MIKU × REPUBLIC OF GAMERS
+        </p>
+
+        <h1>
+          ¡Feliz cumpleaños,<br>
+          <em>Diana!</em>
+        </h1>
+
+        <p class="hero-subtitle">
+          Un pequeño detalle hecho con todo mi cariño.
+        </p>
+
+        <p class="hero-description">
+          Un día especial merece algo especial. Preparé este
+          pequeño universo para celebrar contigo, con un toque
+          de música, magia y tus mundos favoritos.
+        </p>
+
+        <a class="primary-button" href="#mensaje">
+          DESCUBRIR TU REGALO
+          <span>↘</span>
+        </a>
+
+        <div class="hero-tags">
+          <span>01 / YOUR DAY</span>
+          <span>MIKU COLORS</span>
+          <span>ROG STYLE</span>
+        </div>
+
+      </div>
+
+      <!-- IMAGEN PNG DE HATSUNE MIKU -->
+
+      <div class="hero-art">
+
+        <!--
+          Guarda tu imagen PNG de Hatsune Miku como:
+          img/miku.png
+
+          Si quieres utilizar otro nombre, cambia el src
+          de la imagen de abajo.
+        -->
+
+        <img
+          id="mikuImage"
+          src="img/miku.png"
+          alt="Hatsune Miku"
+          class="miku-image"
+        >
+
+        <!-- Diseño alternativo si todavía no tienes el PNG -->
+
+        <div class="miku-fallback" id="mikuFallback" aria-hidden="true">
+
+          <div class="fallback-orbit orbit-one"></div>
+          <div class="fallback-orbit orbit-two"></div>
+
+          <div class="fallback-star">✦</div>
+
+          <span>HATSUNE</span>
+          <strong>MIKU</strong>
+
+          <small>01 / SPECIAL GUEST</small>
+
+        </div>
+
+        <div class="art-label label-top">
+          VIRTUAL SINGER <b>01</b>
+        </div>
+
+        <div class="art-label label-bottom">
+
+          <span class="equalizer">
+            <i></i>
+            <i></i>
+            <i></i>
+            <i></i>
+          </span>
+
+          CELEBRATE THE MOMENT
+
+        </div>
+
+        <span class="decor decor-a">✧</span>
+        <span class="decor decor-b">✦</span>
+
+      </div>
+
+      <a class="scroll-cue" href="#mensaje">
+        <span>SCROLL TO EXPLORE</span>
+        <b>↓</b>
+      </a>
+
+    </section>
+
+    <!-- CARTA DE CUMPLEAÑOS -->
+
+    <section class="section message-section reveal" id="mensaje">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">A MESSAGE FOR YOU</p>
+
+        <h2>
+          Unas palabras <em>especiales</em>
+        </h2>
+
+      </div>
+
+      <article class="message-card glass-card">
+
+        <span class="quote-mark">“</span>
+
+        <p>
+          ¡Feliz cumpleaños, Diana! Quiero decirte que eres una gran persona y espero que la pases increíble en tu día. Perdón por la tardanza, pero ojalá te guste mucho este presente que hice para ti con todo mi cariño. Tomando en cuenta lo poco que sé de tus gustos, armé algunas secciones especiales pensando en ti. ¡Que se cumplan todos tus deseos hoy y siempre!
+        </p>
+
+        <div class="signature">
+          <span></span>
+          CON MUCHO CARIÑO
+          <span></span>
+        </div>
+
+      </article>
+
+    </section>
+
+    <!-- ROSA DE LOS DESEOS -->
+
+    <section class="section rose-section reveal" id="rosa">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">
+          INTERACTIVE EXPERIENCE / 01
+        </p>
+
+        <h2>
+          La rosa de <em>los deseos</em>
+        </h2>
+
+        <p class="section-intro">
+          Cada pétalo guarda un deseo. Toca uno y descubre
+          el mensaje que tiene para ti.
+        </p>
+
+      </div>
+
+      <div class="rose-layout glass-card">
+
+        <div class="rose-visual">
+
+          <svg
+            id="wishRose"
+            viewBox="0 0 360 390"
+            role="img"
+            aria-label="Rosa roja interactiva con pétalos que puedes retirar"
+          >
+
+            <defs>
+
+              <linearGradient id="stemGradient" x1="0" y1="0" x2="1" y2="1">
+                <stop stop-color="#8debdc"/>
+                <stop offset="1" stop-color="#168c83"/>
+              </linearGradient>
+
+              <linearGradient id="petalGradient" x1="0" y1="0" x2="1" y2="1">
+                <stop stop-color="#ff8caa"/>
+                <stop offset=".5" stop-color="#e83e75"/>
+                <stop offset="1" stop-color="#85214e"/>
+              </linearGradient>
+
+              <linearGradient id="leafGradient" x1="0" y1="0" x2="1" y2="1">
+                <stop stop-color="#8debdc"/>
+                <stop offset="1" stop-color="#087a70"/>
+              </linearGradient>
+
+            </defs>
+
+            <!-- Tallo -->
+
+            <path
+              d="M179 190 C177 250 195 295 170 360"
+              fill="none"
+              stroke="url(#stemGradient)"
+              stroke-width="8"
+              stroke-linecap="round"
+            />
+
+            <!-- Hojas -->
+
+            <path
+              d="M181 270 C125 224 94 248 105 281 C127 301 158 289 181 270Z"
+              fill="url(#leafGradient)"
+              stroke="#9bf5e6"
+              stroke-width="2"
+            />
+
+            <path
+              d="M179 316 C225 270 263 286 249 319 C226 340 199 330 179 316Z"
+              fill="url(#leafGradient)"
+              stroke="#9bf5e6"
+              stroke-width="2"
+            />
+
+            <!-- PÉTALOS INTERACTIVOS -->
+
+            <g class="petal-group">
+
+              <path class="petal" d="M180 183 C130 173 121 125 154 101 C174 88 192 111 180 183Z" fill="url(#petalGradient)"/>
+
+              <path class="petal" d="M181 181 C177 126 207 91 237 111 C259 127 235 164 181 181Z" fill="url(#petalGradient)"/>
+
+              <path class="petal" d="M183 183 C228 145 270 158 264 190 C259 217 219 216 183 183Z" fill="url(#petalGradient)"/>
+
+              <path class="petal" d="M183 185 C229 204 237 250 204 260 C178 269 166 224 183 185Z" fill="url(#petalGradient)"/>
+
+              <path class="petal" d="M180 185 C169 235 128 253 111 226 C96 202 136 177 180 185Z" fill="url(#petalGradient)"/>
+
+              <path class="petal" d="M180 181 C143 151 148 111 177 103 C207 96 215 142 180 181Z" fill="url(#petalGradient)"/>
+
+              <path class="petal" d="M181 183 C205 137 245 137 254 164 C263 192 218 208 181 183Z" fill="url(#petalGradient)"/>
+
+              <path class="petal" d="M182 185 C217 213 207 250 180 252 C151 253 149 212 182 185Z" fill="url(#petalGradient)"/>
+
+              <path class="petal" d="M179 184 C132 204 105 181 119 156 C135 131 166 150 179 184Z" fill="url(#petalGradient)"/>
+
+              <path class="petal" d="M180 181 C164 144 179 119 198 125 C222 132 212 164 180 181Z" fill="url(#petalGradient)"/>
+
+              <path class="petal" d="M183 184 C219 174 238 194 224 216 C209 238 181 213 183 184Z" fill="url(#petalGradient)"/>
+
+              <path class="petal" d="M179 184 C149 205 126 190 137 169 C148 149 174 160 179 184Z" fill="url(#petalGradient)"/>
+
+            </g>
+
+            <circle cx="181" cy="184" r="13" fill="#ffd7e5" opacity=".9"/>
+
+          </svg>
+
+        </div>
+
+        <div class="rose-content">
+
+          <span class="mini-label">A WISH FOR YOU</span>
+
+          <h3>Un deseo a la vez</h3>
+
+          <p id="roseInstruction">
+            Haz clic en un pétalo para descubrir tu primer deseo.
+          </p>
+
+          <div class="wish-display" id="wishDisplay" aria-live="polite">
+            ✧ Que hoy sea un día inolvidable. ✧
+          </div>
+
+          <div class="petal-counter">
+            PÉTALOS RESTANTES
+            <strong id="petalCount">12</strong>
+          </div>
+
+          <button
+            class="secondary-button hidden"
+            id="resetRose"
+            type="button"
+          >
+            Volver a armar la rosa 🌹
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- PASTEL DE CUMPLEAÑOS -->
+
+    <section class="section cake-section reveal" id="pastel">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">
+          INTERACTIVE EXPERIENCE / 02
+        </p>
+
+        <h2>
+          Hora de pedir un <em>deseo</em>
+        </h2>
+
+        <p class="section-intro">
+          Hay que celebrar este día como se merece.
+          ¡Prepara tu deseo!
+        </p>
+
+      </div>
+
+      <div class="cake-card glass-card">
+
+        <button
+          class="cake-hit-area"
+          id="cakeTrigger"
+          type="button"
+          aria-label="Tocar el pastel para soplar las velas"
+        >
+
+          <svg
+            class="birthday-cake"
+            viewBox="0 0 440 330"
+            role="img"
+            aria-label="Pastel de cumpleaños de dos pisos con tres velas"
+          >
+
+            <ellipse
+              cx="220"
+              cy="294"
+              rx="174"
+              ry="20"
+              fill="#00d8ca"
+              opacity=".12"
+            />
+
+            <!-- Piso inferior -->
+
+            <rect
+              x="66"
+              y="180"
+              width="308"
+              height="111"
+              rx="24"
+              fill="#f5f2ff"
+            />
+
+            <path
+              d="M66 207 Q95 185 122 207 T178 207 T234 207 T290 207 T346 207 T374 207 V230 H66Z"
+              fill="#ff8db7"
+            />
+
+            <!-- Piso superior -->
+
+            <rect
+              x="105"
+              y="113"
+              width="230"
+              height="93"
+              rx="20"
+              fill="#fff8ff"
+            />
+
+            <path
+              d="M105 140 Q128 122 151 140 T197 140 T243 140 T289 140 T335 140 V160 H105Z"
+              fill="#ff8db7"
+            />
+
+            <path
+              d="M105 176 Q120 166 137 176 T169 176 T201 176 T233 176 T265 176 T297 176 T335 176"
+              fill="none"
+              stroke="#e95e9a"
+              stroke-width="4"
+            />
+
+            <!-- Decoración -->
+
+            <g fill="#00bdb4">
+              <circle cx="95" cy="244" r="4"/>
+              <circle cx="130" cy="269" r="4"/>
+              <circle cx="174" cy="237" r="4"/>
+              <circle cx="220" cy="265" r="4"/>
+              <circle cx="267" cy="239" r="4"/>
+              <circle cx="312" cy="267" r="4"/>
+              <circle cx="348" cy="242" r="4"/>
+            </g>
+
+            <g fill="#ffcc55">
+              <circle cx="115" cy="224" r="4"/>
+              <circle cx="155" cy="251" r="4"/>
+              <circle cx="200" cy="225" r="4"/>
+              <circle cx="244" cy="250" r="4"/>
+              <circle cx="292" cy="222" r="4"/>
+              <circle cx="333" cy="255" r="4"/>
+            </g>
+
+            <!-- Velas y llamas -->
+
+            <g class="candle">
+
+              <rect x="155" y="65" width="17" height="57" rx="5" fill="#00c9bd"/>
+
+              <rect x="212" y="51" width="17" height="71" rx="5" fill="#ff75aa"/>
+
+              <rect x="269" y="65" width="17" height="57" rx="5" fill="#00c9bd"/>
+
+              <path d="M163 60 C143 39 165 22 164 8 C185 31 183 47 163 60Z" class="flame"/>
+
+              <path d="M220 46 C200 25 222 8 221 -7 C242 17 240 33 220 46Z" class="flame"/>
+
+              <path d="M277 60 C257 39 279 22 278 8 C299 31 297 47 277 60Z" class="flame"/>
+
+            </g>
+
+            <text
+              x="220"
+              y="166"
+              text-anchor="middle"
+              fill="#a63c77"
+              font-size="19"
+              font-family="Georgia"
+              font-style="italic"
+            >
+              Diana
+            </text>
+
+            <path
+              d="M55 294 H385"
+              stroke="#00d8ca"
+              stroke-width="5"
+              stroke-linecap="round"
+            />
+
+          </svg>
+
+        </button>
+
+        <p class="cake-hint">
+          También puedes tocar directamente el pastel.
+        </p>
+
+        <button
+          class="primary-button"
+          id="blowCandles"
+          type="button"
+        >
+          ¡Pedir un deseo y soplar las velas! ✨
+        </button>
+
+        <div
+          class="celebration-message"
+          id="celebrationMessage"
+          aria-live="polite"
+        >
+          <span>✦</span>
+          <strong>¡Que se cumpla tu deseo, Diana!</strong>
+          <span>✦</span>
+        </div>
+
+        <button
+          class="secondary-button"
+          id="relightCandles"
+          type="button"
+        >
+          Volver a encender las velas
+        </button>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+
+  <footer class="footer">
+
+    <span>MIKU × ROG / BIRTHDAY PROJECT</span>
+
+    <p>
+      Hecho con cariño para Diana <b>♥</b>
+    </p>
+
+    <span>END OF TRANSMISSION ✦</span>
+
+  </footer>
+
+  <!-- REPRODUCTOR DE MÚSICA -->
+
+  <aside class="music-player" aria-label="Reproductor de música">
+
+    <div class="music-disc" id="musicDisc">
+      <span>♫</span>
+    </div>
+
+    <div class="music-info">
+
+      <small id="musicStatus">NOW PLAYING</small>
+
+      <strong>Cumpleaños Feliz</strong>
+
+      <label for="volumeControl">VOL.</label>
+
+      <input
+        id="volumeControl"
+        type="range"
+        min="0"
+        max="1"
+        step="0.01"
+        value="0.5"
+        aria-label="Volumen"
+      >
+
+    </div>
+
+    <button
+      id="musicToggle"
+      class="music-toggle"
+      type="button"
+      aria-label="Reproducir música"
+    >
+      ▶
+    </button>
+
+  </aside>
+
+  <!--
+    MP3 OPCIONAL:
+    Descomenta esta línea y cambia USAR_MP3 a true en script.js.
+
+    <audio id="audio-mp3" src="musica/cancion.mp3" loop></audio>
+  -->
+
+  <script src="script.js"></script>
+
+</body>
+</html>
